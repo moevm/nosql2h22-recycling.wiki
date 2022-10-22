@@ -1,9 +1,10 @@
 # Admin moqup
 ![image](https://user-images.githubusercontent.com/54914813/197337485-f8fd8857-66a6-442b-ac6f-13a1e738a818.png)
+Так же доступно по [ссылке](https://app.moqups.com/TTuzzqaXbf8DRi4DOhJ9A3C7y0pgtsbr/view/page/ad64222d5)
 
 # Client moqup
 ![image](https://user-images.githubusercontent.com/54914813/197337534-96c4f9ad-af72-4943-8094-44a2940c0915.png)
-
+Так же доступно по [ссылке](https://app.moqups.com/Jx8ISQsrl6zBN2m2OgrxmHvlMGYdmCRX/view/page/a1578f441)
 
 ## Client's Use cases
 ### Сценарий использования – “Сдача вторсырья в пункт приема”
